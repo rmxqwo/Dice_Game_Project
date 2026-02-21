@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://darvvciv1mro4"]
+
+[ext_resource type="Script" uid="uid://bkup10q2l5aql" path="res://Dices/default_dice.gd" id="1_x5oja"]
+[ext_resource type="Texture2D" uid="uid://p7lfjltpr3mh" path="res://icon.svg" id="2_7tr0d"]
+
+[node name="Default_Dice" type="Node2D"]
+script = ExtResource("1_x5oja")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_7tr0d")
